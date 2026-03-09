@@ -1,0 +1,38 @@
+[
+  {
+    "n_agents": 2,
+    "x_dim": 30,
+    "y_dim": 30,
+    "n_cities": 2,
+    "max_rails_between_cities": 4,
+    "max_rail_pairs_in_city": 2,
+    "malfunction_rate": 0.0
+  },
+  {
+    "n_agents": 2,
+    "x_dim": 30,
+    "y_dim": 30,
+    "n_cities": 2,
+    "max_rails_between_cities": 2,
+    "max_rail_pairs_in_city": 1,
+    "malfunction_rate": 0.0002
+  },
+  {
+    "n_agents": 5,
+    "x_dim": 30,
+    "y_dim": 30,
+    "n_cities": 2,
+    "max_rails_between_cities": 2,
+    "max_rail_pairs_in_city": 2,
+    "malfunction_rate": 0.01
+  },
+  {
+    "n_agents": 10,
+    "x_dim": 30,
+    "y_dim": 30,
+    "n_cities": 3,
+    "max_rails_between_cities": 2,
+    "max_rail_pairs_in_city": 2,
+    "malfunction_rate": 0.005
+  }
+]

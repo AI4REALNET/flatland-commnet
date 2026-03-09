@@ -1,0 +1,16 @@
+logs/
+checkpoints/
+replay_buffers/
+images/
+runs/
+wandb/
+archive/
+env_snapshots/
+eval_logs/
+.vscode/
+.DS_Store
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
