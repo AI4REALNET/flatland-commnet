@@ -1,6 +1,6 @@
 # flatland-commnet
 
-The work builds upon the Flatland environment by AIcrowd, using the policies PPO and DDDQN, and extends them with CommNet, an fully-connectedd inter-agent message passing model.
+The work builds upon the Flatland environment by AIcrowd, using the policies PPO and DDDQN, and extends them with CommNet, a fully-connected inter-agent message passing model.
 
 This research explores whether learned communication can help agents improve coordination and reduce deadlocks under constrained spatial environments and sparse rewards.
 
